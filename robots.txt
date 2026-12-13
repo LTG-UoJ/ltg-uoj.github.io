@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.ltg.jfn.ac.lk/sitemap.xml
