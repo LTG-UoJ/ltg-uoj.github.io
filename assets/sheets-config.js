@@ -20,7 +20,8 @@ const LTG_SHEETS = {
     "tabs": [
       "datasets",
       "tools"
-    ]
+    ],
+    "optionalTabs": ["models"]
   },
   "members": {
     "id": "1KL4oEAxmBaCP20cnLgFI1ZrUlrZW7ysnx0uqcAo_Gbw",
