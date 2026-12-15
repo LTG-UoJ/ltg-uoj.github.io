@@ -97,3 +97,18 @@
  .resource-table .resource-name{font-size:1.1rem}.resource-table .record-links{flex-direction:row;flex-wrap:wrap;gap:.35rem .8rem}
 }
 @media(max-width:480px){[data-sheet="resources"] .controls{grid-template-columns:minmax(0,1fr)}.resource-table tbody tr[data-record]{padding:.8rem .35rem}.resource-table .resource-group-heading th{padding-left:.35rem}}
+
+/* Resource category bands: one column header, distinct catalogue sections. */
+[data-sheet="resources"] .resource-table .resource-group-heading th{
+  background:#e7f0f1;color:#203a49;border-top:8px solid var(--paper);
+  border-bottom:1px solid #b7cdd0;border-left:4px solid #0b857f;
+  padding:.75rem .8rem;font:700 1.1rem/1.4 system-ui,sans-serif;
+}
+[data-sheet="resources"] .resource-table tbody[data-resource-category="Models"] .resource-group-heading th{
+  background:#e8edf4;border-left-color:#395d85;border-bottom-color:#c3cfe0;
+}
+[data-sheet="resources"] .resource-table tbody[data-resource-category="Tools & software"] .resource-group-heading th{
+  background:#f4eee7;border-left-color:#96754e;border-bottom-color:#d9cbbc;
+}
+[data-sheet="projects"] .record-group h2{font:650 1.25rem/1.4 system-ui,sans-serif;}
+@media(max-width:900px){[data-sheet="resources"] .resource-table .resource-group-heading th{padding:.65rem .6rem;font-size:1.05rem;}}
